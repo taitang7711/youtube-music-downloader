@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Nhạc MP3 và video (không đẩy lên git vì dung lượng lớn)
+*.mp3
+*.mp4
+*.m4a
+*.webm
+*.part
+
+# Các thư mục chứa nhạc
+Nhac_Remix/
+Nhac_Tre/
+Dam_Vinh_Hung/
+Nhac_Do/
+Nhac_Bolero/
+
+# FFmpeg và Deno (binary files)
+ffmpeg.exe
+deno.exe
+deno.zip
+
+# Cookies
+cookies.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
